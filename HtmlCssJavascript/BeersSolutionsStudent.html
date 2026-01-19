@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Beer Game</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>🍺 Beer Guess Game 🍺</h1>
+            <p>Retrouvez le nom de la bière cachée !</p>
+        </header>
+
+        <div class="game-controls">
+            <input id="cmdBiere" type="button" value="Nouvelle Partie" class="btn-primary" />
+        </div>
+
+        <div id="zoneAffichage" class="word-display">
+            <span class="placeholder-text">Cliquez sur "Nouvelle Partie" pour commencer</span>
+        </div>
+
+        <div class="vowels-zone">
+            <p>Révéler les voyelles :</p>
+            <div class="buttons-row">
+                <input type="button" value="A" class="voyelle" />
+                <input type="button" value="E" class="voyelle" />
+                <input type="button" value="I" class="voyelle" />
+                <input type="button" value="O" class="voyelle" />
+                <input type="button" value="U" class="voyelle" />
+                <input type="button" value="Y" class="voyelle" />
+            </div>
+        </div>
+
+        <div class="guess-zone">
+            <input id="txtBiere" type="hidden" /> <input id="txtProposition" type="text" placeholder="Entrez le nom complet ici..." />
+            <input id="cmdProposer" type="button" value="Vérifier" class="btn-secondary" />
+        </div>
+        
+        <div id="messageResultat"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

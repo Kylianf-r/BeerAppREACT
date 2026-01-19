@@ -1,0 +1,144 @@
+:root {
+    --beer-gold: #f28e1c;
+    --beer-dark: #2d2d2d;
+    --beer-foam: #f0f0f0;
+    --success: #28a745;
+    --error: #dc3545;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: var(--beer-dark);
+    color: var(--beer-foam);
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+    align-items: center;
+}
+
+.container {
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+    text-align: center;
+    width: 90%;
+    max-width: 600px;
+    border: 2px solid var(--beer-gold);
+}
+
+h1 {
+    font-family: 'Fredoka One', cursive;
+    color: var(--beer-gold);
+    margin-bottom: 0.5rem;
+    font-size: 2.5rem;
+}
+
+/* Zone d'affichage des lettres (carrés) */
+.word-display {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin: 30px 0;
+    min-height: 60px;
+}
+
+.lettre-box {
+    width: 40px;
+    height: 40px;
+    background: white;
+    color: var(--beer-dark);
+    font-weight: bold;
+    font-size: 1.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    text-transform: uppercase;
+}
+
+.etreCachee {
+    background-color: var(--beer-gold);
+    color: transparent; /* On cache le texte mais il est là */
+    cursor: default;
+}
+
+/* Boutons */
+input[type="button"] {
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-weight: bold;
+    transition: transform 0.1s;
+}
+
+input[type="button"]:active {
+    transform: scale(0.95);
+}
+
+.btn-primary {
+    background-color: var(--beer-gold);
+    color: white;
+    font-size: 1.2rem;
+    padding: 15px 30px;
+}
+
+.btn-secondary {
+    background-color: #555;
+    color: white;
+}
+
+.voyelle {
+    background-color: white;
+    color: var(--beer-dark);
+    width: 40px;
+    height: 40px;
+    padding: 0 !important;
+    font-size: 1.2rem;
+    border-radius: 50% !important;
+    margin: 5px;
+}
+
+.voyelle:hover {
+    background-color: var(--beer-gold);
+    color: white;
+}
+
+.guess-zone {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+#txtProposition {
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    width: 60%;
+    font-size: 1rem;
+}
+
+/* Classes pour le feedback JS */
+.vert {
+    background-color: var(--success) !important;
+    color: white !important;
+}
+
+.rouge {
+    background-color: var(--error) !important;
+    color: white !important;
+    animation: shake 0.5s;
+}
+
+@keyframes shake {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    50% { transform: translateX(5px); }
+    75% { transform: translateX(-5px); }
+    100% { transform: translateX(0); }
+}

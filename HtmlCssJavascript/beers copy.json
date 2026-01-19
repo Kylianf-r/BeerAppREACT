@@ -1,0 +1,2547 @@
+[
+        {
+                "CodeBrasserie": "anne",
+                "NomBrasserie": "Brasserie d'Annoeullin",
+                "Ville": "Annoeullin",
+                "NomRegion": "Nord-Pas-de-Calais",
+                "Marques": [
+                        {
+                                "NomMarque": "Angelus",
+                                "CodeBrasserie": "anne",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Angelus",
+                                                "Version": "Angelus",
+                                                "NumType": 5,
+                                                "CouleurBiere": "brune     ",
+                                                "TauxAlcool": 7.0000000e+000,
+                                                "Caracteristiques": "Biere de garde au froment",
+                                                "DateCreation": "2006-05-01"
+                                        }
+                                ]
+                        },
+                        {
+                                "NomMarque": "Pastor Ale",
+                                "CodeBrasserie": "anne",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Pastor Ale",
+                                                "Version": "Pastor Ale",
+                                                "NumType": 3,
+                                                "CouleurBiere": "brune     ",
+                                                "TauxAlcool": 6.5000000e+000,
+                                                "Caracteristiques": "tres bonne imitation de ses voisines britanniques",
+                                                "DateCreation": "2006-04-14"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "arto",
+                "NomBrasserie": "Brasseries Artois (Interbrew)",
+                "Ville": "Leuwen",
+                "NomRegion": "Flandre",
+                "Marques": [
+                        {
+                                "NomMarque": "Loburg",
+                                "CodeBrasserie": "arto",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Loburg",
+                                                "Version": "Pilsener",
+                                                "NumType": 1,
+                                                "CouleurBiere": "rousse    ",
+                                                "TauxAlcool": 5.6999998e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-03-31"
+                                        }
+                                ]
+                        },
+                        {
+                                "NomMarque": "Stella",
+                                "CodeBrasserie": "arto",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Stella",
+                                                "Version": "Club de Stella Artois",
+                                                "NumType": 1,
+                                                "CouleurBiere": "rousse    ",
+                                                "TauxAlcool": 5.9000001e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-12-05"
+                                        },
+                                        {
+                                                "NomMarque": "Stella",
+                                                "Version": "Stella Artois",
+                                                "NumType": 1,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 5.1999998e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-05-13"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "ayin",
+                "NomBrasserie": "Brauerei Ayinger",
+                "Ville": "Aying",
+                "NomRegion": "Baviere",
+                "Marques": [
+                        {
+                                "NomMarque": "Ayinger",
+                                "CodeBrasserie": "ayin",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Ayinger",
+                                                "Version": "Bräu-Weisse",
+                                                "NumType": 6,
+                                                "CouleurBiere": "rousse    ",
+                                                "TauxAlcool": 5.0000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-06-01"
+                                        },
+                                        {
+                                                "NomMarque": "Ayinger",
+                                                "Version": "Fortunator Doppelbock Dunkel",
+                                                "NumType": 2,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 7.5000000e+000,
+                                                "Caracteristiques": "vendue en France sous le nom de celebrator",
+                                                "DateCreation": "2006-07-01"
+                                        },
+                                        {
+                                                "NomMarque": "Ayinger",
+                                                "Version": "Jahrhundert-Bier",
+                                                "NumType": 10,
+                                                "CouleurBiere": "brune     ",
+                                                "TauxAlcool": 5.5000000e+000,
+                                                "Caracteristiques": "plaisante biere de soif",
+                                                "DateCreation": "2006-08-01"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "bass",
+                "NomBrasserie": "Bass Brewers ltd",
+                "Ville": "Burton-upon-Trent",
+                "NomRegion": "Grande-Bretagne",
+                "Marques": [
+                        {
+                                "NomMarque": "Bass",
+                                "CodeBrasserie": "bass",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Bass",
+                                                "Version": "Pale Ale",
+                                                "NumType": 3,
+                                                "CouleurBiere": "rousse    ",
+                                                "TauxAlcool": 5.0000000e+000,
+                                                "Caracteristiques": "peinte dans un tableau de Manet  \"Un bar aux Folies-Bergeres\"",
+                                                "DateCreation": "2006-09-01"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "bate",
+                "NomBrasserie": "George Bateman & son",
+                "Ville": "Wainfleet",
+                "NomRegion": "Grande-Bretagne",
+                "Marques": [
+                        {
+                                "NomMarque": "Batemans",
+                                "CodeBrasserie": "bate",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Batemans",
+                                                "Version": "India Pale Ale",
+                                                "NumType": 3,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 3.8000000e+000,
+                                                "Caracteristiques": "cette appellation renvoie à l'epoque de l'Empire des Indes",
+                                                "DateCreation": "2006-10-01"
+                                        },
+                                        {
+                                                "NomMarque": "Batemans",
+                                                "Version": "Triple XB.  Ale",
+                                                "NumType": 3,
+                                                "CouleurBiere": "brune     ",
+                                                "TauxAlcool": 5.5000000e+000,
+                                                "Caracteristiques": "bitter ale",
+                                                "DateCreation": "2006-11-01"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "beck",
+                "NomBrasserie": "Brauerei Beck",
+                "Ville": "Bremen",
+                "NomRegion": "Brême",
+                "Marques": [
+                        {
+                                "NomMarque": "Beck's",
+                                "CodeBrasserie": "beck",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Beck's",
+                                                "Version": "Beck's Bier",
+                                                "NumType": 1,
+                                                "CouleurBiere": "rousse    ",
+                                                "TauxAlcool": 4.5000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-12-01"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "belh",
+                "NomBrasserie": "Belhaven Brewery",
+                "Ville": "Dumbar",
+                "NomRegion": "Ecosse",
+                "Marques": [
+                        {
+                                "NomMarque": "Belhaven",
+                                "CodeBrasserie": "belh",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Belhaven",
+                                                "Version": "Scottish Ale",
+                                                "NumType": 3,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 4.5000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-01-13"
+                                        }
+                                ]
+                        },
+                        {
+                                "NomMarque": "Saint-Andrew",
+                                "CodeBrasserie": "belh",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Saint-Andrew",
+                                                "Version": "Saint-Andrew's Ale",
+                                                "NumType": 3,
+                                                "CouleurBiere": "brune     ",
+                                                "TauxAlcool": 4.5999999e+000,
+                                                "Caracteristiques": "typique ale d'Ecosse",
+                                                "DateCreation": "2006-04-26"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "berl",
+                "NomBrasserie": "Berliner Kindl Brauerei AG",
+                "Ville": "Postdam",
+                "NomRegion": "Berlin",
+                "Marques": [
+                        {
+                                "NomMarque": "Berliner Kindl",
+                                "CodeBrasserie": "berl",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Berliner Kindl",
+                                                "Version": "Weisse",
+                                                "NumType": 6,
+                                                "CouleurBiere": "brune     ",
+                                                "TauxAlcool": 2.5000000e+000,
+                                                "Caracteristiques": "les blanches berlinoises sont moins fortes que celles de Baviere",
+                                                "DateCreation": "2006-01-14"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "bost",
+                "NomBrasserie": "Brasserie Bosteels",
+                "Ville": "Buggenhout",
+                "NomRegion": "Flandre",
+                "Marques": [
+                        {
+                                "NomMarque": "Kwak",
+                                "CodeBrasserie": "bost",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Kwak",
+                                                "Version": "Pauwel Kwak",
+                                                "NumType": 10,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 8.0000000e+000,
+                                                "Caracteristiques": "à boire dans son verre: sorte de cornue accrochee à un support de bois",
+                                                "DateCreation": "2006-03-20"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "bran",
+                "NomBrasserie": "Brasserie Brand",
+                "Ville": "Limbourg",
+                "NomRegion": "Pays-Bas",
+                "Marques": [
+                        {
+                                "NomMarque": "Brand",
+                                "CodeBrasserie": "bran",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Brand",
+                                                "Version": "Up (Urtyp)",
+                                                "NumType": 1,
+                                                "CouleurBiere": "rousse    ",
+                                                "TauxAlcool": 5.5000000e+000,
+                                                "Caracteristiques": "une pils remarquable, non pasteurisee",
+                                                "DateCreation": "2006-01-18"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "brau",
+                "NomBrasserie": "Brau A.G.",
+                "Ville": "Schwechat",
+                "NomRegion": "Autriche",
+                "Marques": [
+                        {
+                                "NomMarque": "Edelweiss",
+                                "CodeBrasserie": "brau",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Edelweiss",
+                                                "Version": "Weizen",
+                                                "NumType": 6,
+                                                "CouleurBiere": "rousse    ",
+                                                "TauxAlcool": 5.0000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-11-02"
+                                        }
+                                ]
+                        },
+                        {
+                                "NomMarque": "Zipfer",
+                                "CodeBrasserie": "brau",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Zipfer",
+                                                "Version": "Urtyp",
+                                                "NumType": 1,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 4.5000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-05-28"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "budv",
+                "NomBrasserie": "Budvar",
+                "Ville": "Ceske Budejovice",
+                "NomRegion": "Rep. Tcheque",
+                "Marques": [
+                        {
+                                "NomMarque": "Budweiser",
+                                "CodeBrasserie": "budv",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Budweiser",
+                                                "Version": "Budvar",
+                                                "NumType": 1,
+                                                "CouleurBiere": "brune     ",
+                                                "TauxAlcool": 5.0000000e+000,
+                                                "Caracteristiques": "l'authentique",
+                                                "DateCreation": "2006-01-20"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "carl",
+                "NomBrasserie": "Brasserie Carlsberg",
+                "Ville": "Copenhague",
+                "NomRegion": "Danemark",
+                "Marques": [
+                        {
+                                "NomMarque": "Carlsberg",
+                                "CodeBrasserie": "carl",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Carlsberg",
+                                                "Version": "Carlsberg",
+                                                "NumType": 1,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 5.5000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-01-22"
+                                        },
+                                        {
+                                                "NomMarque": "Carlsberg",
+                                                "Version": "Elephant",
+                                                "NumType": 1,
+                                                "CouleurBiere": "brune     ",
+                                                "TauxAlcool": 7.1999998e+000,
+                                                "Caracteristiques": "une amertune imperiale",
+                                                "DateCreation": "2006-01-23"
+                                        }
+                                ]
+                        },
+                        {
+                                "NomMarque": "Tuborg",
+                                "CodeBrasserie": "carl",
+                                "Bieres": [
+                                        {}
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "chim",
+                "NomBrasserie": "SA des bieres de Chimay, abb. de Scourmont",
+                "Ville": "Chimay",
+                "NomRegion": "Wallonie",
+                "Marques": [
+                        {
+                                "NomMarque": "Chimay",
+                                "CodeBrasserie": "chim",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Chimay",
+                                                "Version": "Blanche(33cl), Cinq Cents(75cl)",
+                                                "NumType": 8,
+                                                "CouleurBiere": "brune     ",
+                                                "TauxAlcool": 8.0000000e+000,
+                                                "Caracteristiques": "elle n'a rien de blanche, seule la capsule est blanche",
+                                                "DateCreation": "2006-01-29"
+                                        },
+                                        {
+                                                "NomMarque": "Chimay",
+                                                "Version": "Bleue",
+                                                "NumType": 8,
+                                                "CouleurBiere": "rousse    ",
+                                                "TauxAlcool": 9.0000000e+000,
+                                                "Caracteristiques": "bien charpentee",
+                                                "DateCreation": "2006-01-30"
+                                        },
+                                        {
+                                                "NomMarque": "Chimay",
+                                                "Version": "Rouge (33cl), Premiere ( 75cl)",
+                                                "NumType": 8,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 7.0000000e+000,
+                                                "Caracteristiques": "biere sur levure refermentee en bouteille",
+                                                "DateCreation": "2006-01-31"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "chou",
+                "NomBrasserie": "Brasserie La Choulette",
+                "Ville": "Hordain",
+                "NomRegion": "Nord-Pas-de-Calais",
+                "Marques": [
+                        {
+                                "NomMarque": "La Choulette",
+                                "CodeBrasserie": "chou",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "La Choulette",
+                                                "Version": "Ambree",
+                                                "NumType": 5,
+                                                "CouleurBiere": "rousse    ",
+                                                "TauxAlcool": 7.5000000e+000,
+                                                "Caracteristiques": "biere artisanale",
+                                                "DateCreation": "2006-03-22"
+                                        }
+                                ]
+                        },
+                        {
+                                "NomMarque": "Sans-Culottes",
+                                "CodeBrasserie": "chou",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Sans-Culottes",
+                                                "Version": "Biere des Sans-Culottes",
+                                                "NumType": 5,
+                                                "CouleurBiere": "brune     ",
+                                                "TauxAlcool": 7.0000000e+000,
+                                                "Caracteristiques": "biere artisanale",
+                                                "DateCreation": "2006-02-05"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "damm",
+                "NomBrasserie": "S.A Damm",
+                "Ville": "Barcelonne",
+                "NomRegion": "Espagne",
+                "Marques": [
+                        {
+                                "NomMarque": "Estrella",
+                                "CodeBrasserie": "damm",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Estrella",
+                                                "Version": "Estrella",
+                                                "NumType": 1,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 5.4000001e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-02-15"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "debl",
+                "NomBrasserie": "Brasserie De Block",
+                "Ville": "Peizegem-Merchten",
+                "NomRegion": "Flandre",
+                "Marques": [
+                        {
+                                "NomMarque": "Satan",
+                                "CodeBrasserie": "debl",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Satan",
+                                                "Version": "Red",
+                                                "NumType": 10,
+                                                "CouleurBiere": "rousse    ",
+                                                "TauxAlcool": 8.0000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-03-05"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "dego",
+                "NomBrasserie": "Brasserie De Gouden Boom",
+                "Ville": "Bruges",
+                "NomRegion": "Flandre",
+                "Marques": [
+                        {
+                                "NomMarque": "Bruges",
+                                "CodeBrasserie": "dego",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Bruges",
+                                                "Version": "Blanche de Bruges",
+                                                "NumType": 6,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 5.0000000e+000,
+                                                "Caracteristiques": "goût sec et rustique",
+                                                "DateCreation": "2006-01-19"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "deke",
+                "NomBrasserie": "Brasserie De Keersmaecker (Alken-Maes)",
+                "Ville": "Kogbbegen",
+                "NomRegion": "Flandre",
+                "Marques": [
+                        {
+                                "NomMarque": "Mort Subite",
+                                "CodeBrasserie": "deke",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Mort Subite",
+                                                "Version": "Framboise",
+                                                "NumType": 9,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 4.0000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-07-04"
+                                        },
+                                        {
+                                                "NomMarque": "Mort Subite",
+                                                "Version": "Gueuse Lambic",
+                                                "NumType": 9,
+                                                "CouleurBiere": "brune     ",
+                                                "TauxAlcool": 4.5000000e+000,
+                                                "Caracteristiques": "coupage de jeunes et de vieux lambics",
+                                                "DateCreation": "2006-08-04"
+                                        },
+                                        {
+                                                "NomMarque": "Mort Subite",
+                                                "Version": "Kriek",
+                                                "NumType": 9,
+                                                "CouleurBiere": "rousse    ",
+                                                "TauxAlcool": 4.3000002e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-09-04"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "dekl",
+                "NomBrasserie": "De Kluis Brouwerij van Hoegaarden (Interbrew)",
+                "Ville": "Hoegaarden",
+                "NomRegion": "Flandre",
+                "Marques": [
+                        {
+                                "NomMarque": "Fruit Defendu",
+                                "CodeBrasserie": "dekl",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Fruit Defendu",
+                                                "Version": "De Verboden Vrucht",
+                                                "NumType": 10,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 8.8000002e+000,
+                                                "Caracteristiques": "une curiosite, tres gazeuse",
+                                                "DateCreation": "2006-02-27"
+                                        }
+                                ]
+                        },
+                        {
+                                "NomMarque": "Hoegaarden",
+                                "CodeBrasserie": "dekl",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Hoegaarden",
+                                                "Version": "Blanche",
+                                                "NumType": 6,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 5.0000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-11-03"
+                                        },
+                                        {
+                                                "NomMarque": "Hoegaarden",
+                                                "Version": "Grand Cru",
+                                                "NumType": 10,
+                                                "CouleurBiere": "brune     ",
+                                                "TauxAlcool": 8.6999998e+000,
+                                                "Caracteristiques": "refermentee en bouteille et naturellement voilee",
+                                                "DateCreation": "2006-12-03"
+                                        },
+                                        {
+                                                "NomMarque": "Hoegaarden",
+                                                "Version": "Julius",
+                                                "NumType": 10,
+                                                "CouleurBiere": "rousse    ",
+                                                "TauxAlcool": 8.8000002e+000,
+                                                "Caracteristiques": "refermentee en bouteille",
+                                                "DateCreation": "2006-03-13"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "diek",
+                "NomBrasserie": "Brasserie Diekirch",
+                "Ville": "Diekirch",
+                "NomRegion": "Luxembourg",
+                "Marques": [
+                        {
+                                "NomMarque": "Diekirch",
+                                "CodeBrasserie": "diek",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Diekirch",
+                                                "Version": "Exclusive",
+                                                "NumType": 1,
+                                                "CouleurBiere": "rousse    ",
+                                                "TauxAlcool": 5.1999998e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-05-02"
+                                        },
+                                        {
+                                                "NomMarque": "Diekirch",
+                                                "Version": "Grande reserve",
+                                                "NumType": 1,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 6.9000001e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-06-02"
+                                        },
+                                        {
+                                                "NomMarque": "Diekirch",
+                                                "Version": "Premium",
+                                                "NumType": 1,
+                                                "CouleurBiere": "brune     ",
+                                                "TauxAlcool": 4.8000002e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-07-02"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "dubu",
+                "NomBrasserie": "Brasserie Dubuisson",
+                "Ville": "Pipaix",
+                "NomRegion": "Wallonie",
+                "Marques": [
+                        {
+                                "NomMarque": "Bush",
+                                "CodeBrasserie": "dubu",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Bush",
+                                                "Version": "Bush Beer",
+                                                "NumType": 10,
+                                                "CouleurBiere": "rousse    ",
+                                                "TauxAlcool": 1.2000000e+001,
+                                                "Caracteristiques": "rien à voir avec la biere americaine legere",
+                                                "DateCreation": "2006-01-21"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "dupo",
+                "NomBrasserie": "Brasserie Dupont",
+                "Ville": "Tourpes-Leuze",
+                "NomRegion": "Wallonie",
+                "Marques": [
+                        {
+                                "NomMarque": "Moinette",
+                                "CodeBrasserie": "dupo",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Moinette",
+                                                "Version": "Moinette blonde",
+                                                "NumType": 4,
+                                                "CouleurBiere": "rousse    ",
+                                                "TauxAlcool": 8.5000000e+000,
+                                                "Caracteristiques": "= Moinette des iguanodons de Bernissart ou Broqueroise de l'abbaye de St Denis",
+                                                "DateCreation": "2006-06-04"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "duyc",
+                "NomBrasserie": "Brasserie Duyck",
+                "Ville": "Jenlain-en-Avesnois",
+                "NomRegion": "Nord-Pas-de-Calais",
+                "Marques": [
+                        {
+                                "NomMarque": "Jenlain",
+                                "CodeBrasserie": "duyc",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Jenlain",
+                                                "Version": "Jenlain",
+                                                "NumType": 5,
+                                                "CouleurBiere": "brune     ",
+                                                "TauxAlcool": 6.0000000e+000,
+                                                "Caracteristiques": "une valeur sure",
+                                                "DateCreation": "2006-03-15"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "eeck",
+                "NomBrasserie": "Van Eecke",
+                "Ville": "Watou",
+                "NomRegion": "Flandre",
+                "Marques": [
+                        {
+                                "NomMarque": "Watou",
+                                "CodeBrasserie": "eeck",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Watou",
+                                                "Version": "Blanche de Watou",
+                                                "NumType": 6,
+                                                "CouleurBiere": "rousse    ",
+                                                "TauxAlcool": 5.0000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-05-24"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "effe",
+                "NomBrasserie": "Effes Pilsen Group",
+                "Ville": "Istanbul",
+                "NomRegion": "Turquie",
+                "Marques": [
+                        {
+                                "NomMarque": "Effes Pilsener",
+                                "CodeBrasserie": "effe",
+                                "Bieres": [
+                                        {}
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "egge",
+                "NomBrasserie": "Eggenberger Schlossbrauerei",
+                "Ville": "Salzkammergut",
+                "NomRegion": "Autriche",
+                "Marques": [
+                        {
+                                "NomMarque": "Nessie",
+                                "CodeBrasserie": "egge",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Nessie",
+                                                "Version": "Mac Queen's",
+                                                "NumType": 10,
+                                                "CouleurBiere": "brune     ",
+                                                "TauxAlcool": 7.5000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-11-04"
+                                        }
+                                ]
+                        },
+                        {
+                                "NomMarque": "Urbock",
+                                "CodeBrasserie": "egge",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Urbock",
+                                                "Version": "Urbock 23°",
+                                                "NumType": 10,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 9.8999996e+000,
+                                                "Caracteristiques": "la plus forte du Pays",
+                                                "DateCreation": "2006-05-19"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "einb",
+                "NomBrasserie": "Einbecker Brauhaus A.G.",
+                "Ville": "Einbeck",
+                "NomRegion": "Basse-Saxe",
+                "Marques": [
+                        {
+                                "NomMarque": "Einbecker",
+                                "CodeBrasserie": "einb",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Einbecker",
+                                                "Version": "Ur-Bock",
+                                                "NumType": 2,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 6.5000000e+000,
+                                                "Caracteristiques": "suave, maltee, assez seche",
+                                                "DateCreation": "2006-12-02"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "eku",
+                "NomBrasserie": "Erste Kummelbacher Aktienbrauerei",
+                "Ville": "Kulmbach",
+                "NomRegion": "Baviere",
+                "Marques": [
+                        {
+                                "NomMarque": "Eku",
+                                "CodeBrasserie": "eku",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Eku",
+                                                "Version": "Eku pils",
+                                                "NumType": 1,
+                                                "CouleurBiere": "brune     ",
+                                                "TauxAlcool": 5.0000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-02-13"
+                                        },
+                                        {
+                                                "NomMarque": "Eku",
+                                                "Version": "Kulminator ou Eku 28",
+                                                "NumType": 2,
+                                                "CouleurBiere": "rousse    ",
+                                                "TauxAlcool": 1.1000000e+001,
+                                                "Caracteristiques": "puissante, pour les amateurs de sensations fortes",
+                                                "DateCreation": "2006-02-14"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "eldr",
+                "NomBrasserie": "Eldridge Pope & Co",
+                "Ville": "Dorchester",
+                "NomRegion": "Grande-Bretagne",
+                "Marques": [
+                        {
+                                "NomMarque": "Crystal",
+                                "CodeBrasserie": "eldr",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Crystal",
+                                                "Version": "Light Ale",
+                                                "NumType": 3,
+                                                "CouleurBiere": "brune     ",
+                                                "TauxAlcool": 3.0000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-01-02"
+                                        }
+                                ]
+                        },
+                        {
+                                "NomMarque": "Royal Oak",
+                                "CodeBrasserie": "eldr",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Royal Oak",
+                                                "Version": "Ale",
+                                                "NumType": 3,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 4.8000002e+000,
+                                                "Caracteristiques": "bitter ale",
+                                                "DateCreation": "2006-04-25"
+                                        }
+                                ]
+                        },
+                        {
+                                "NomMarque": "Thomas Hardy's",
+                                "CodeBrasserie": "eldr",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Thomas Hardy's",
+                                                "Version": "Ale",
+                                                "NumType": 3,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 1.2000000e+001,
+                                                "Caracteristiques": "Old Ale,en  bouteille numerotee et millesimee",
+                                                "DateCreation": "2006-05-16"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "enge",
+                "NomBrasserie": "Engel Brauerei",
+                "Ville": "Schwäbisch Gmünd",
+                "NomRegion": "Bad-Wurtemberg",
+                "Marques": [
+                        {
+                                "NomMarque": "Kloster",
+                                "CodeBrasserie": "enge",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Kloster",
+                                                "Version": "Sankt Bernhard",
+                                                "NumType": 1,
+                                                "CouleurBiere": "brune     ",
+                                                "TauxAlcool": 7.5000000e+000,
+                                                "Caracteristiques": "à boire avec des bretzels geants",
+                                                "DateCreation": "2006-03-18"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "fisc",
+                "NomBrasserie": "Brasserie Fischer",
+                "Ville": "Schiltigheim",
+                "NomRegion": "Alsace-Lorraine",
+                "Marques": [
+                        {
+                                "NomMarque": "Desperados",
+                                "CodeBrasserie": "fisc",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Desperados",
+                                                "Version": "Desperados",
+                                                "NumType": 10,
+                                                "CouleurBiere": "brune     ",
+                                                "TauxAlcool": 5.9000001e+000,
+                                                "Caracteristiques": "desesperante",
+                                                "DateCreation": "2006-04-02"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "gaya",
+                "NomBrasserie": "Les Enfants de Gayant",
+                "Ville": "Douai",
+                "NomRegion": "Nord-Pas-de-Calais",
+                "Marques": [
+                        {
+                                "NomMarque": "Celta",
+                                "CodeBrasserie": "gaya",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Celta",
+                                                "Version": "Sans alcool",
+                                                "NumType": 1,
+                                                "CouleurBiere": "rousse    ",
+                                                "TauxAlcool": 0.0000000e+000,
+                                                "Caracteristiques": "une des plus anciennes de France",
+                                                "DateCreation": "2006-01-24"
+                                        }
+                                ]
+                        },
+                        {
+                                "NomMarque": "Saint-Landelin",
+                                "CodeBrasserie": "gaya",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Saint-Landelin",
+                                                "Version": "Ambree",
+                                                "NumType": 4,
+                                                "CouleurBiere": "rousse    ",
+                                                "TauxAlcool": 6.8000002e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-04-27"
+                                        },
+                                        {
+                                                "NomMarque": "Saint-Landelin",
+                                                "Version": "Blonde",
+                                                "NumType": 4,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 5.9000001e+000,
+                                                "Caracteristiques": "produite autrefois à l'abbaye de St-Crespin",
+                                                "DateCreation": "2006-04-28"
+                                        },
+                                        {
+                                                "NomMarque": "Saint-Landelin",
+                                                "Version": "Brune",
+                                                "NumType": 4,
+                                                "CouleurBiere": "brune     ",
+                                                "TauxAlcool": 6.1999998e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-04-29"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "grol",
+                "NomBrasserie": "Brasserie Grolsch",
+                "Ville": "Enschede",
+                "NomRegion": "Pays-Bas",
+                "Marques": [
+                        {
+                                "NomMarque": "Grolsch",
+                                "CodeBrasserie": "grol",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Grolsch",
+                                                "Version": "Herfst Bock",
+                                                "NumType": 2,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 6.5000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-05-03"
+                                        },
+                                        {
+                                                "NomMarque": "Grolsch",
+                                                "Version": "Premium Pilsner",
+                                                "NumType": 1,
+                                                "CouleurBiere": "brune     ",
+                                                "TauxAlcool": 5.0000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-06-03"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "guib",
+                "NomBrasserie": "Brasserie Saint-Guibert (Interbrew)",
+                "Ville": "Mont-Saint-guibert",
+                "NomRegion": "Wallonie",
+                "Marques": [
+                        {
+                                "NomMarque": "Leffe",
+                                "CodeBrasserie": "guib",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Leffe",
+                                                "Version": "Blonde",
+                                                "NumType": 4,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 6.5000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-03-26"
+                                        },
+                                        {
+                                                "NomMarque": "Leffe",
+                                                "Version": "Brune",
+                                                "NumType": 4,
+                                                "CouleurBiere": "brune     ",
+                                                "TauxAlcool": 6.3000002e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-03-27"
+                                        },
+                                        {
+                                                "NomMarque": "Leffe",
+                                                "Version": "Radieuse",
+                                                "NumType": 4,
+                                                "CouleurBiere": "rousse    ",
+                                                "TauxAlcool": 8.5000000e+000,
+                                                "Caracteristiques": "tres houblonnee",
+                                                "DateCreation": "2006-03-28"
+                                        },
+                                        {
+                                                "NomMarque": "Leffe",
+                                                "Version": "Triple",
+                                                "NumType": 4,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 8.3999996e+000,
+                                                "Caracteristiques": "refermentee en bouteille",
+                                                "DateCreation": "2006-03-29"
+                                        },
+                                        {
+                                                "NomMarque": "Leffe",
+                                                "Version": "Vieille Cuvee",
+                                                "NumType": 4,
+                                                "CouleurBiere": "brune     ",
+                                                "TauxAlcool": 8.1999998e+000,
+                                                "Caracteristiques": "aromatisee aux epices",
+                                                "DateCreation": "2006-03-30"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "guin",
+                "NomBrasserie": "Brasserie Guinness",
+                "Ville": "Dublin",
+                "NomRegion": "Irlande",
+                "Marques": [
+                        {
+                                "NomMarque": "Guinness",
+                                "CodeBrasserie": "guin",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Guinness",
+                                                "Version": "Extra Stout",
+                                                "NumType": 7,
+                                                "CouleurBiere": "rousse    ",
+                                                "TauxAlcool": 5.0999999e+000,
+                                                "Caracteristiques": "Etrange et bourratif breuvage",
+                                                "DateCreation": "2006-07-03"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "hann",
+                "NomBrasserie": "Hannen Brauerei",
+                "Ville": "Mönchengladbar",
+                "NomRegion": "Rhenanie-Westphalie",
+                "Marques": [
+                        {
+                                "NomMarque": "Hannen",
+                                "CodeBrasserie": "hann",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Hannen",
+                                                "Version": "Albier",
+                                                "NumType": 10,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 4.8000002e+000,
+                                                "Caracteristiques": "biere à l'ancienne (altbier) de ferment. haute,  typique du bassin de la rhur",
+                                                "DateCreation": "2006-08-03"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "hein",
+                "NomBrasserie": "Brasserie Heineken",
+                "Ville": "Amsterdam",
+                "NomRegion": "Pays-Bas",
+                "Marques": [
+                        {
+                                "NomMarque": "Heineken",
+                                "CodeBrasserie": "hein",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Heineken",
+                                                "Version": "Lager",
+                                                "NumType": 1,
+                                                "CouleurBiere": "brune     ",
+                                                "TauxAlcool": 5.0000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-09-03"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "huyg",
+                "NomBrasserie": "Brasserie  Huyghe",
+                "Ville": "Melle",
+                "NomRegion": "Bruxelles",
+                "Marques": [
+                        {
+                                "NomMarque": "Delirium Tremens",
+                                "CodeBrasserie": "huyg",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Delirium Tremens",
+                                                "Version": "Delirium Tremens",
+                                                "NumType": 10,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 9.0000000e+000,
+                                                "Caracteristiques": "à consommer avec moderation",
+                                                "DateCreation": "2006-03-02"
+                                        }
+                                ]
+                        },
+                        {
+                                "NomMarque": "La Guillotine",
+                                "CodeBrasserie": "huyg",
+                                "Bieres": [
+                                        {}
+                                ]
+                        },
+                        {
+                                "NomMarque": "La Poiluchette",
+                                "CodeBrasserie": "huyg",
+                                "Bieres": [
+                                        {}
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "john",
+                "NomBrasserie": "Brasserie John Martin",
+                "Ville": "Genval",
+                "NomRegion": "Wallonie",
+                "Marques": [
+                        {
+                                "NomMarque": "Gordon",
+                                "CodeBrasserie": "john",
+                                "Bieres": [
+                                        {}
+                                ]
+                        },
+                        {
+                                "NomMarque": "John Martin's",
+                                "CodeBrasserie": "john",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "John Martin's",
+                                                "Version": "Pale Ale",
+                                                "NumType": 3,
+                                                "CouleurBiere": "rousse    ",
+                                                "TauxAlcool": 5.0000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-03-16"
+                                        },
+                                        {
+                                                "NomMarque": "John Martin's",
+                                                "Version": "Special",
+                                                "NumType": 3,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 5.8000002e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-03-17"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "kkbou",
+                "NomBrasserie": "kkboudin",
+                "Ville": "fezgg",
+                "NomRegion": "Brême",
+                "Marques": [
+                        {
+                                "Bieres": [
+                                        {}
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "Koni",
+                "NomBrasserie": "Browerij de Koninck",
+                "Ville": "Anvers",
+                "NomRegion": "Flandre",
+                "Marques": [
+                        {
+                                "NomMarque": "De Koninck",
+                                "CodeBrasserie": "koni",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "De Koninck",
+                                                "Version": "De Koninck",
+                                                "NumType": 3,
+                                                "CouleurBiere": "rousse    ",
+                                                "TauxAlcool": 5.0000000e+000,
+                                                "Caracteristiques": "aussi legere qu'une pils",
+                                                "DateCreation": "2006-02-02"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "kron",
+                "NomBrasserie": "Brasseries Kronenbourg",
+                "Ville": "Strasbourg",
+                "NomRegion": "Alsace-Lorraine",
+                "Marques": [
+                        {
+                                "NomMarque": "1664",
+                                "CodeBrasserie": "kron",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "1664",
+                                                "Version": "1664",
+                                                "NumType": 1,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 6.3000002e+000,
+                                                "Caracteristiques": "date de la fondation de la Brasserie",
+                                                "DateCreation": "2006-01-01"
+                                        }
+                                ]
+                        },
+                        {
+                                "NomMarque": "Kronenbourg",
+                                "CodeBrasserie": "kron",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Kronenbourg",
+                                                "Version": "Kronenbourg",
+                                                "NumType": 1,
+                                                "CouleurBiere": "rousse    ",
+                                                "TauxAlcool": 0.0000000e+000,
+                                                "Caracteristiques": "biere de grande diffusion",
+                                                "DateCreation": "2006-03-19"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "lefe",
+                "NomBrasserie": "Brasserie Lefebvre",
+                "Ville": "Quenast",
+                "NomRegion": "Wallonie",
+                "Marques": [
+                        {
+                                "NomMarque": "Bonne Esperance",
+                                "CodeBrasserie": "lefe",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Bonne Esperance",
+                                                "Version": "Abbaye de Bonne Esperance",
+                                                "NumType": 4,
+                                                "CouleurBiere": "brune     ",
+                                                "TauxAlcool": 8.0000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-01-17"
+                                        }
+                                ]
+                        },
+                        {
+                                "NomMarque": "Floreffe",
+                                "CodeBrasserie": "lefe",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Floreffe",
+                                                "Version": "Blonde",
+                                                "NumType": 4,
+                                                "CouleurBiere": "rousse    ",
+                                                "TauxAlcool": 6.5000000e+000,
+                                                "Caracteristiques": "filtree et pasteurisee",
+                                                "DateCreation": "2006-02-17"
+                                        },
+                                        {
+                                                "NomMarque": "Floreffe",
+                                                "Version": "Double",
+                                                "NumType": 4,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 7.0000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-02-18"
+                                        },
+                                        {
+                                                "NomMarque": "Floreffe",
+                                                "Version": "La meilleure",
+                                                "NumType": 4,
+                                                "CouleurBiere": "brune     ",
+                                                "TauxAlcool": 8.0000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-02-19"
+                                        },
+                                        {
+                                                "NomMarque": "Floreffe",
+                                                "Version": "Triple",
+                                                "NumType": 4,
+                                                "CouleurBiere": "rousse    ",
+                                                "TauxAlcool": 7.5000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-02-20"
+                                        }
+                                ]
+                        },
+                        {
+                                "NomMarque": "La Blanche Foudroyante",
+                                "CodeBrasserie": "lefe",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "La Blanche Foudroyante",
+                                                "Version": "de Bruxelles",
+                                                "NumType": 6,
+                                                "CouleurBiere": "brune     ",
+                                                "TauxAlcool": 4.5000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-03-21"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "lind",
+                "NomBrasserie": "Brasserie Lindemans",
+                "Ville": "Vlezenbeeck",
+                "NomRegion": "Flandre",
+                "Marques": [
+                        {
+                                "NomMarque": "Faro",
+                                "CodeBrasserie": "lind",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Faro",
+                                                "Version": "Faro Lambic",
+                                                "NumType": 9,
+                                                "CouleurBiere": "brune     ",
+                                                "TauxAlcool": 4.6999998e+000,
+                                                "Caracteristiques": "boison legere et merveilleuse",
+                                                "DateCreation": "2006-02-16"
+                                        }
+                                ]
+                        },
+                        {
+                                "NomMarque": "Foudroyante",
+                                "CodeBrasserie": "lind",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Foudroyante",
+                                                "Version": "Framboise",
+                                                "NumType": 9,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 3.5000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-02-21"
+                                        },
+                                        {
+                                                "NomMarque": "Foudroyante",
+                                                "Version": "Gueuze",
+                                                "NumType": 9,
+                                                "CouleurBiere": "brune     ",
+                                                "TauxAlcool": 5.0000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-02-22"
+                                        },
+                                        {
+                                                "NomMarque": "Foudroyante",
+                                                "Version": "Kriek",
+                                                "NumType": 9,
+                                                "CouleurBiere": "rousse    ",
+                                                "TauxAlcool": 4.0000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-02-23"
+                                        }
+                                ]
+                        },
+                        {
+                                "NomMarque": "Pêcheresse",
+                                "CodeBrasserie": "lind",
+                                "Bieres": [
+                                        {}
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "maes",
+                "NomBrasserie": "Brasserie Maes (Alken-Maes)",
+                "Ville": "Waarlos",
+                "NomRegion": "Flandre",
+                "Marques": [
+                        {
+                                "NomMarque": "Maes",
+                                "CodeBrasserie": "maes",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Maes",
+                                                "Version": "Maes pils",
+                                                "NumType": 1,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 5.0999999e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-01-04"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "moor",
+                "NomBrasserie": "Brasserie Moorgat",
+                "Ville": "Breendonk",
+                "NomRegion": "Flandre",
+                "Marques": [
+                        {
+                                "NomMarque": "Duvel",
+                                "CodeBrasserie": "moor",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Duvel",
+                                                "Version": "Rouge",
+                                                "NumType": 10,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 8.5000000e+000,
+                                                "Caracteristiques": "blonde au goût de brune de fermentation haute",
+                                                "DateCreation": "2006-09-02"
+                                        },
+                                        {
+                                                "NomMarque": "Duvel",
+                                                "Version": "Verte",
+                                                "NumType": 10,
+                                                "CouleurBiere": "brune     ",
+                                                "TauxAlcool": 7.5000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-10-02"
+                                        }
+                                ]
+                        },
+                        {
+                                "NomMarque": "Maredsous",
+                                "CodeBrasserie": "moor",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Maredsous",
+                                                "Version": "Maredsous 10",
+                                                "NumType": 4,
+                                                "CouleurBiere": "brune     ",
+                                                "TauxAlcool": 9.5000000e+000,
+                                                "Caracteristiques": "refermentee en bouteille",
+                                                "DateCreation": "2006-02-04"
+                                        },
+                                        {
+                                                "NomMarque": "Maredsous",
+                                                "Version": "Maredsous 6",
+                                                "NumType": 4,
+                                                "CouleurBiere": "rousse    ",
+                                                "TauxAlcool": 6.8000002e+000,
+                                                "Caracteristiques": "refermentee en bouteille",
+                                                "DateCreation": "2006-03-04"
+                                        },
+                                        {
+                                                "NomMarque": "Maredsous",
+                                                "Version": "Maredsous 6 foncee",
+                                                "NumType": 4,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 6.4000001e+000,
+                                                "Caracteristiques": "refermentee en bouteille",
+                                                "DateCreation": "2006-04-04"
+                                        },
+                                        {
+                                                "NomMarque": "Maredsous",
+                                                "Version": "Maredsous 8",
+                                                "NumType": 4,
+                                                "CouleurBiere": "brune     ",
+                                                "TauxAlcool": 8.0000000e+000,
+                                                "Caracteristiques": "refermentee en bouteille",
+                                                "DateCreation": "2006-05-04"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "newc",
+                "NomBrasserie": "Scottish and Newcastle Breweries",
+                "Ville": "Edimburg",
+                "NomRegion": "Ecosse",
+                "Marques": [
+                        {
+                                "NomMarque": "Highlander",
+                                "CodeBrasserie": "newc",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Highlander",
+                                                "Version": "Traditionnal",
+                                                "NumType": 3,
+                                                "CouleurBiere": "rousse    ",
+                                                "TauxAlcool": 4.5000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-10-03"
+                                        }
+                                ]
+                        },
+                        {
+                                "NomMarque": "Tartan",
+                                "CodeBrasserie": "newc",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Tartan",
+                                                "Version": "Special Bitter",
+                                                "NumType": 3,
+                                                "CouleurBiere": "rousse    ",
+                                                "TauxAlcool": 3.5000000e+000,
+                                                "Caracteristiques": "Bitter ale",
+                                                "DateCreation": "2006-05-15"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "orva",
+                "NomBrasserie": "Brasserie d'Orval, abbaye N-D d'Orval",
+                "Ville": "Villers-devant-Orval",
+                "NomRegion": "Wallonie",
+                "Marques": [
+                        {
+                                "NomMarque": "Orval",
+                                "CodeBrasserie": "orva",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Orval",
+                                                "Version": "Biere d'Orval",
+                                                "NumType": 8,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 6.1999998e+000,
+                                                "Caracteristiques": "la visite de l'abbaye vaut le detour",
+                                                "DateCreation": "2006-04-13"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "otta",
+                "NomBrasserie": "Ottakringer Harmer AG",
+                "Ville": "Vienne",
+                "NomRegion": "Autriche",
+                "Marques": [
+                        {
+                                "NomMarque": "Gold Fassl",
+                                "CodeBrasserie": "otta",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Gold Fassl",
+                                                "Version": "Spezial",
+                                                "NumType": 1,
+                                                "CouleurBiere": "brune     ",
+                                                "TauxAlcool": 5.5999999e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-02-28"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "paul",
+                "NomBrasserie": "Paulaner Bräuerei",
+                "Ville": "Munich",
+                "NomRegion": "Baviere",
+                "Marques": [
+                        {
+                                "NomMarque": "Paulaner",
+                                "CodeBrasserie": "paul",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Paulaner",
+                                                "Version": "Hefe-Weissbier",
+                                                "NumType": 6,
+                                                "CouleurBiere": "rousse    ",
+                                                "TauxAlcool": 5.0000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-04-15"
+                                        },
+                                        {
+                                                "NomMarque": "Paulaner",
+                                                "Version": "Hefe-Weissbier Dunkel",
+                                                "NumType": 6,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 5.0000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-04-16"
+                                        },
+                                        {
+                                                "NomMarque": "Paulaner",
+                                                "Version": "Oktoberfest",
+                                                "NumType": 10,
+                                                "CouleurBiere": "brune     ",
+                                                "TauxAlcool": 0.0000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-04-17"
+                                        },
+                                        {
+                                                "NomMarque": "Paulaner",
+                                                "Version": "Premium pils",
+                                                "NumType": 1,
+                                                "CouleurBiere": "rousse    ",
+                                                "TauxAlcool": 4.3000002e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-04-18"
+                                        },
+                                        {
+                                                "NomMarque": "Paulaner",
+                                                "Version": "Salvator",
+                                                "NumType": 2,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 8.0000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-04-19"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "pero",
+                "NomBrasserie": "Birra Peroni Industriale Spa",
+                "Ville": "Rome",
+                "NomRegion": "Italie",
+                "Marques": [
+                        {
+                                "NomMarque": "Nastro Azzuro",
+                                "CodeBrasserie": "pero",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Nastro Azzuro",
+                                                "Version": "Premium",
+                                                "NumType": 1,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 5.1999998e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-10-04"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "plze",
+                "NomBrasserie": "Plzensky Prazdroj Urquel",
+                "Ville": "Plzen",
+                "NomRegion": "Rep. Tcheque",
+                "Marques": [
+                        {
+                                "NomMarque": "Pilsner",
+                                "CodeBrasserie": "plze",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Pilsner",
+                                                "Version": "Urquell",
+                                                "NumType": 1,
+                                                "CouleurBiere": "brune     ",
+                                                "TauxAlcool": 4.4000001e+000,
+                                                "Caracteristiques": "une des meilleure pils du monde et historiquement la 1ere",
+                                                "DateCreation": "2006-04-20"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "roch",
+                "NomBrasserie": "Abbaye N-D de St remy",
+                "Ville": "Rochefort",
+                "NomRegion": "Wallonie",
+                "Marques": [
+                        {
+                                "NomMarque": "Rochefort",
+                                "CodeBrasserie": "roch",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Rochefort",
+                                                "Version": "Trappistes Rochefort 10",
+                                                "NumType": 8,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 1.1300000e+001,
+                                                "Caracteristiques": "moelleuse, presque sirupeuse",
+                                                "DateCreation": "2006-04-22"
+                                        },
+                                        {
+                                                "NomMarque": "Rochefort",
+                                                "Version": "Trappistes Rochefort 6",
+                                                "NumType": 8,
+                                                "CouleurBiere": "brune     ",
+                                                "TauxAlcool": 7.5000000e+000,
+                                                "Caracteristiques": "goût voisin de la 10 mais moins alcoolise",
+                                                "DateCreation": "2006-04-23"
+                                        },
+                                        {
+                                                "NomMarque": "Rochefort",
+                                                "Version": "Trappistes Rochefort 8",
+                                                "NumType": 8,
+                                                "CouleurBiere": "rousse    ",
+                                                "TauxAlcool": 9.5000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-04-24"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "sanm",
+                "NomBrasserie": "San Miguel Fabricadas de Cerveza y Malta",
+                "Ville": "Madrid",
+                "NomRegion": "Espagne",
+                "Marques": [
+                        {
+                                "NomMarque": "San Miguel",
+                                "CodeBrasserie": "sanm",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "San Miguel",
+                                                "Version": "Premium Lager",
+                                                "NumType": 1,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 5.4000001e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-01-05"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "scot",
+                "NomBrasserie": "Scottish Brewers",
+                "Ville": "Edimbourg",
+                "NomRegion": "Ecosse",
+                "Marques": [
+                        {
+                                "NomMarque": "Douglas",
+                                "CodeBrasserie": "scot",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Douglas",
+                                                "Version": "Scotch Ale",
+                                                "NumType": 3,
+                                                "CouleurBiere": "rousse    ",
+                                                "TauxAlcool": 8.6000004e+000,
+                                                "Caracteristiques": "Bitter ale",
+                                                "DateCreation": "2006-08-02"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "smed",
+                "NomBrasserie": "Brasserie De Smedt",
+                "Ville": "Opwijk",
+                "NomRegion": "Flandre",
+                "Marques": [
+                        {
+                                "NomMarque": "Affligem",
+                                "CodeBrasserie": "smed",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Affligem",
+                                                "Version": "Blonde",
+                                                "NumType": 4,
+                                                "CouleurBiere": "brune     ",
+                                                "TauxAlcool": 7.0000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-02-01"
+                                        },
+                                        {
+                                                "NomMarque": "Affligem",
+                                                "Version": "Double",
+                                                "NumType": 4,
+                                                "CouleurBiere": "rousse    ",
+                                                "TauxAlcool": 7.0000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-03-01"
+                                        },
+                                        {
+                                                "NomMarque": "Affligem",
+                                                "Version": "Triple",
+                                                "NumType": 4,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 8.5000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-04-01"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "smit",
+                "NomBrasserie": "Samuel Smith The Old Brewery",
+                "Ville": "Tadcaster",
+                "NomRegion": "Grande-Bretagne",
+                "Marques": [
+                        {
+                                "NomMarque": "Imperial Stout",
+                                "CodeBrasserie": "smit",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Imperial Stout",
+                                                "Version": "double malt",
+                                                "NumType": 7,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 7.5000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-03-14"
+                                        }
+                                ]
+                        },
+                        {
+                                "NomMarque": "Oatmeal",
+                                "CodeBrasserie": "smit",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Oatmeal",
+                                                "Version": "Stout",
+                                                "NumType": 7,
+                                                "CouleurBiere": "rousse    ",
+                                                "TauxAlcool": 5.0000000e+000,
+                                                "Caracteristiques": "stout typique",
+                                                "DateCreation": "2006-12-04"
+                                        }
+                                ]
+                        },
+                        {
+                                "NomMarque": "Samuel Smith's",
+                                "CodeBrasserie": "smit",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Samuel Smith's",
+                                                "Version": "Old Brewery Pale Ale",
+                                                "NumType": 3,
+                                                "CouleurBiere": "rousse    ",
+                                                "TauxAlcool": 5.0000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-04-30"
+                                        }
+                                ]
+                        },
+                        {
+                                "NomMarque": "Taddy",
+                                "CodeBrasserie": "smit",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Taddy",
+                                                "Version": "Porter",
+                                                "NumType": 7,
+                                                "CouleurBiere": "brune     ",
+                                                "TauxAlcool": 4.5999999e+000,
+                                                "Caracteristiques": "un des quelques porter encore brasse en Angleterre",
+                                                "DateCreation": "2006-05-14"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "spat",
+                "NomBrasserie": "Spaten Franziskaner Brau",
+                "Ville": "Munich",
+                "NomRegion": "Baviere",
+                "Marques": [
+                        {
+                                "NomMarque": "Franziskaner",
+                                "CodeBrasserie": "spat",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Franziskaner",
+                                                "Version": "Club-Wieissbier",
+                                                "NumType": 6,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 5.0000000e+000,
+                                                "Caracteristiques": "version sportive",
+                                                "DateCreation": "2006-02-24"
+                                        },
+                                        {
+                                                "NomMarque": "Franziskaner",
+                                                "Version": "Hefe-Weissbier",
+                                                "NumType": 6,
+                                                "CouleurBiere": "brune     ",
+                                                "TauxAlcool": 5.0000000e+000,
+                                                "Caracteristiques": "seche, mousseuse et pleine de corps",
+                                                "DateCreation": "2006-02-25"
+                                        },
+                                        {
+                                                "NomMarque": "Franziskaner",
+                                                "Version": "Hefe-Weissbier Dunkel",
+                                                "NumType": 6,
+                                                "CouleurBiere": "rousse    ",
+                                                "TauxAlcool": 5.0000000e+000,
+                                                "Caracteristiques": "version foncee de l'Heffe-Weissbier",
+                                                "DateCreation": "2006-02-26"
+                                        }
+                                ]
+                        },
+                        {
+                                "NomMarque": "Spaten",
+                                "CodeBrasserie": "spat",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Spaten",
+                                                "Version": "Optimator",
+                                                "NumType": 2,
+                                                "CouleurBiere": "brune     ",
+                                                "TauxAlcool": 8.0000000e+000,
+                                                "Caracteristiques": "forte et maltee",
+                                                "DateCreation": "2006-08-05"
+                                        },
+                                        {
+                                                "NomMarque": "Spaten",
+                                                "Version": "Pils",
+                                                "NumType": 1,
+                                                "CouleurBiere": "rousse    ",
+                                                "TauxAlcool": 5.0000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-09-05"
+                                        },
+                                        {
+                                                "NomMarque": "Spaten",
+                                                "Version": "Premium Lager",
+                                                "NumType": 1,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 5.1999998e+000,
+                                                "Caracteristiques": "blonde munichoise typique",
+                                                "DateCreation": "2006-10-05"
+                                        },
+                                        {
+                                                "NomMarque": "Spaten",
+                                                "Version": "Ur-Märzen",
+                                                "NumType": 10,
+                                                "CouleurBiere": "brune     ",
+                                                "TauxAlcool": 0.0000000e+000,
+                                                "Caracteristiques": "inventee en 1872 pour l'Oktoberfestbier",
+                                                "DateCreation": "2006-11-05"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "stsy",
+                "NomBrasserie": "Brasserie de Saint-Sylvestre",
+                "Ville": "Saint-Sylvestre",
+                "NomRegion": "Nord-Pas-de-Calais",
+                "Marques": [
+                        {
+                                "NomMarque": "Trois Monts",
+                                "CodeBrasserie": "stsy",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Trois Monts",
+                                                "Version": "Trois Monts",
+                                                "NumType": 5,
+                                                "CouleurBiere": "rousse    ",
+                                                "TauxAlcool": 8.5000000e+000,
+                                                "Caracteristiques": "beneficie du Label \"Qualite Nord Pas-de-Calais\"",
+                                                "DateCreation": "2006-05-18"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "terk",
+                "NomBrasserie": "Grande Brasserie Moderne\/Terken",
+                "Ville": "Roubaix",
+                "NomRegion": "Nord-Pas-de-Calais",
+                "Marques": [
+                        {
+                                "NomMarque": "Septante cinq",
+                                "CodeBrasserie": "terk",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Septante cinq",
+                                                "Version": "Septante cinq",
+                                                "NumType": 5,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 7.5000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-04-05"
+                                        }
+                                ]
+                        },
+                        {
+                                "NomMarque": "Terken",
+                                "CodeBrasserie": "terk",
+                                "Bieres": [
+                                        {}
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "tolle",
+                "NomBrasserie": "Tollemache & Cobbold Brewery",
+                "Ville": "Ipswich",
+                "NomRegion": "Grande-Bretagne",
+                "Marques": [
+                        {
+                                "NomMarque": "Tolly's",
+                                "CodeBrasserie": "tolle",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Tolly's",
+                                                "Version": "Strong Ale",
+                                                "NumType": 3,
+                                                "CouleurBiere": "brune     ",
+                                                "TauxAlcool": 4.5999999e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-05-17"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "trap",
+                "NomBrasserie": "Abbaye de Koninghoeven",
+                "Ville": "Tilburg",
+                "NomRegion": "Pays-Bas",
+                "Marques": [
+                        {
+                                "NomMarque": "La Trappe",
+                                "CodeBrasserie": "trap",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "La Trappe",
+                                                "Version": "Double",
+                                                "NumType": 8,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 6.5000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-03-23"
+                                        },
+                                        {
+                                                "NomMarque": "La Trappe",
+                                                "Version": "Quadruple",
+                                                "NumType": 8,
+                                                "CouleurBiere": "brune     ",
+                                                "TauxAlcool": 1.0000000e+001,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-03-24"
+                                        },
+                                        {
+                                                "NomMarque": "La Trappe",
+                                                "Version": "Triple",
+                                                "NumType": 8,
+                                                "CouleurBiere": "rousse    ",
+                                                "TauxAlcool": 8.0000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-03-25"
+                                        }
+                                ]
+                        },
+                        {
+                                "NomMarque": "ufiozaçzefij",
+                                "CodeBrasserie": "trap",
+                                "Bieres": [
+                                        {}
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "troisFontaine",
+                "NomBrasserie": "Brasserie des trois fontaines",
+                "Ville": "Dijon",
+                "NomRegion": "bourgogne",
+                "Marques": [
+                        {
+                                "NomMarque": "Mandubienne",
+                                "CodeBrasserie": "troisFontaine",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Mandubienne",
+                                                "Version": "bouteille33cl",
+                                                "NumType": 8,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 7.0000000e+000,
+                                                "DateCreation": "2015-10-01"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "unib",
+                "NomBrasserie": "Brasserie Unibroue",
+                "Ville": "Chambly",
+                "NomRegion": "Quebec",
+                "Marques": [
+                        {
+                                "NomMarque": "Chambly",
+                                "CodeBrasserie": "unib",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Chambly",
+                                                "Version": "Eau Benite",
+                                                "NumType": 10,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 7.6999998e+000,
+                                                "Caracteristiques": "Triple fermentation",
+                                                "DateCreation": "2006-01-25"
+                                        },
+                                        {
+                                                "NomMarque": "Chambly",
+                                                "Version": "La Blanche de Chambly",
+                                                "NumType": 6,
+                                                "CouleurBiere": "brune     ",
+                                                "TauxAlcool": 5.0000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-01-26"
+                                        },
+                                        {
+                                                "NomMarque": "Chambly",
+                                                "Version": "La Fin du Monde",
+                                                "NumType": 10,
+                                                "CouleurBiere": "rousse    ",
+                                                "TauxAlcool": 9.0000000e+000,
+                                                "Caracteristiques": "Triple fermentation",
+                                                "DateCreation": "2006-01-27"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "unio",
+                "NomBrasserie": "Brasserie de l'Union (Alken-Maes)",
+                "Ville": "Jumet",
+                "NomRegion": "Wallonie",
+                "Marques": [
+                        {
+                                "NomMarque": "Grimbergem",
+                                "CodeBrasserie": "unio",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Grimbergem",
+                                                "Version": "Blonde",
+                                                "NumType": 4,
+                                                "CouleurBiere": "rousse    ",
+                                                "TauxAlcool": 6.5000000e+000,
+                                                "Caracteristiques": "non refermentee",
+                                                "DateCreation": "2006-01-03"
+                                        },
+                                        {
+                                                "NomMarque": "Grimbergem",
+                                                "Version": "Double",
+                                                "NumType": 4,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 6.5000000e+000,
+                                                "Caracteristiques": "tres seche",
+                                                "DateCreation": "2006-02-03"
+                                        },
+                                        {
+                                                "NomMarque": "Grimbergem",
+                                                "Version": "Optimo Bruno",
+                                                "NumType": 4,
+                                                "CouleurBiere": "brune     ",
+                                                "TauxAlcool": 1.0000000e+001,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-03-03"
+                                        },
+                                        {
+                                                "NomMarque": "Grimbergem",
+                                                "Version": "Triple",
+                                                "NumType": 4,
+                                                "CouleurBiere": "rousse    ",
+                                                "TauxAlcool": 9.0000000e+000,
+                                                "Caracteristiques": "troisieme fermentation en bouteille",
+                                                "DateCreation": "2006-04-03"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "vanh",
+                "NomBrasserie": "Brasserie Van Honsebrouck",
+                "Ville": "IngelMunster",
+                "NomRegion": "Flandre",
+                "Marques": [
+                        {
+                                "NomMarque": "Vieux Bruges",
+                                "CodeBrasserie": "vanh",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Vieux Bruges",
+                                                "Version": "Blanche",
+                                                "NumType": 6,
+                                                "CouleurBiere": "brune     ",
+                                                "TauxAlcool": 4.5000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-05-20"
+                                        },
+                                        {
+                                                "NomMarque": "Vieux Bruges",
+                                                "Version": "Framboise",
+                                                "NumType": 9,
+                                                "CouleurBiere": "rousse    ",
+                                                "TauxAlcool": 4.5000000e+000,
+                                                "Caracteristiques": "commercialisee aussi sous la Marque St Louis",
+                                                "DateCreation": "2006-05-21"
+                                        },
+                                        {
+                                                "NomMarque": "Vieux Bruges",
+                                                "Version": "Gueuze lambic",
+                                                "NumType": 9,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 4.5000000e+000,
+                                                "Caracteristiques": "commercialisee aussi sous la Marque St Louis",
+                                                "DateCreation": "2006-05-22"
+                                        },
+                                        {
+                                                "NomMarque": "Vieux Bruges",
+                                                "Version": "Kriek Lambic",
+                                                "NumType": 9,
+                                                "CouleurBiere": "brune     ",
+                                                "TauxAlcool": 4.5000000e+000,
+                                                "Caracteristiques": "commercialisee aussi sous la Marque St Louis",
+                                                "DateCreation": "2006-05-23"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "well",
+                "NomBrasserie": "Charles Wells ltd",
+                "Ville": "Bedford",
+                "NomRegion": "Grande-Bretagne",
+                "Marques": [
+                        {
+                                "NomMarque": "Bombardier",
+                                "CodeBrasserie": "well",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Bombardier",
+                                                "Version": "Strong Ale",
+                                                "NumType": 3,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 5.5000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-01-16"
+                                        }
+                                ]
+                        },
+                        {
+                                "NomMarque": "Chester",
+                                "CodeBrasserie": "well",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Chester",
+                                                "Version": "Gold",
+                                                "NumType": 3,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 6.5000000e+000,
+                                                "Caracteristiques": "brown strong ale",
+                                                "DateCreation": "2006-01-28"
+                                        }
+                                ]
+                        },
+                        {
+                                "NomMarque": "Red Stripe +",
+                                "CodeBrasserie": "well",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Red Stripe +",
+                                                "Version": "lager",
+                                                "NumType": 1,
+                                                "CouleurBiere": "rousse    ",
+                                                "TauxAlcool": 4.0000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-04-21"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "west",
+                "NomBrasserie": "Brouwerj Abdij Trappisten",
+                "Ville": "Westmalle",
+                "NomRegion": "Flandre",
+                "Marques": [
+                        {
+                                "NomMarque": "Westmalle",
+                                "CodeBrasserie": "west",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Westmalle",
+                                                "Version": "Dubbel",
+                                                "NumType": 8,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 7.0000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-05-25"
+                                        },
+                                        {
+                                                "NomMarque": "Westmalle",
+                                                "Version": "Single Extra",
+                                                "NumType": 8,
+                                                "CouleurBiere": "brune     ",
+                                                "TauxAlcool": 6.0000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-05-26"
+                                        },
+                                        {
+                                                "NomMarque": "Westmalle",
+                                                "Version": "Tripel",
+                                                "NumType": 8,
+                                                "CouleurBiere": "rousse    ",
+                                                "TauxAlcool": 9.0000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-05-27"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "westv",
+                "NomBrasserie": "Abbaye Saint-Sixte",
+                "Ville": "Westvleteren",
+                "NomRegion": "Flandre",
+                "Marques": [
+                        {
+                                "NomMarque": "Sixtus",
+                                "CodeBrasserie": "westv",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Sixtus",
+                                                "Version": "ABT (capsule jaune)",
+                                                "NumType": 8,
+                                                "CouleurBiere": "brune     ",
+                                                "TauxAlcool": 1.1000000e+001,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-05-05"
+                                        },
+                                        {
+                                                "NomMarque": "Sixtus",
+                                                "Version": "Extra  (capsule bleue)",
+                                                "NumType": 8,
+                                                "CouleurBiere": "rousse    ",
+                                                "TauxAlcool": 8.0000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-06-05"
+                                        },
+                                        {
+                                                "NomMarque": "Sixtus",
+                                                "Version": "Speciale  (capsule rouge)",
+                                                "NumType": 8,
+                                                "CouleurBiere": "blonde    ",
+                                                "TauxAlcool": 6.1999998e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-07-05"
+                                        }
+                                ]
+                        },
+                        {
+                                "NomMarque": "Westvleteren",
+                                "CodeBrasserie": "westv",
+                                "Bieres": [
+                                        {}
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "youn",
+                "NomBrasserie": "Young & Co's Brewery",
+                "Ville": "London",
+                "NomRegion": "Grande-Bretagne",
+                "Marques": [
+                        {
+                                "NomMarque": "Black Stout",
+                                "CodeBrasserie": "youn",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Black Stout",
+                                                "Version": "Black Stout",
+                                                "NumType": 7,
+                                                "CouleurBiere": "rousse    ",
+                                                "TauxAlcool": 5.0000000e+000,
+                                                "Caracteristiques": "",
+                                                "DateCreation": "2006-01-15"
+                                        }
+                                ]
+                        }
+                ]
+        },
+        {
+                "CodeBrasserie": "zywi",
+                "NomBrasserie": "Brasserie de Zywiec",
+                "Ville": "Zywiec",
+                "NomRegion": "Pologne",
+                "Marques": [
+                        {
+                                "NomMarque": "Zywiec",
+                                "CodeBrasserie": "zywi",
+                                "Bieres": [
+                                        {
+                                                "NomMarque": "Zywiec",
+                                                "Version": "bouteille 35,6 cl",
+                                                "NumType": 1,
+                                                "CouleurBiere": "brune     ",
+                                                "TauxAlcool": 5.0000000e+000,
+                                                "Caracteristiques": "tres seche et tres amere",
+                                                "DateCreation": "2006-05-29"
+                                        }
+                                ]
+                        }
+                ]
+        }
+]
